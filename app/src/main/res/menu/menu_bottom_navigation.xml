@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_nutrition"
+        android:icon="@drawable/ic_nutrition"
+        android:title="@string/nav_nutrition" />
+    
+    <item
+        android:id="@+id/navigation_activities"
+        android:icon="@drawable/ic_activities"
+        android:title="@string/nav_activities" />
+    
+    <item
+        android:id="@+id/navigation_health"
+        android:icon="@drawable/ic_health"
+        android:title="@string/nav_health" />
+    
+    <item
+        android:id="@+id/navigation_goals"
+        android:icon="@drawable/ic_goals"
+        android:title="@string/nav_goals" />
+    
+    <item
+        android:id="@+id/navigation_profile"
+        android:icon="@drawable/ic_community"
+        android:title="Profil" />
+</menu>

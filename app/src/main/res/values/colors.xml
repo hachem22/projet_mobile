@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern Primary Palette (Deep Purple & Indigo) -->
+    <color name="primary">#673AB7</color>
+    <color name="primary_dark">#512DA8</color>
+    <color name="primary_light">#D1C4E9</color>
+    <color name="accent">#00E5FF</color>
+    
+    <!-- Vibrant Module Colors (Modern Shades) -->
+    <color name="nutrition_color">#00C853</color>
+    <color name="activities_color">#FFAB00</color>
+    <color name="health_color">#FF1744</color>
+    <color name="goals_color">#2979FF</color>
+    <color name="community_color">#AA00FF</color>
+    
+    <!-- Premium Backgrounds -->
+    <color name="background">#F8F9FA</color>
+    <color name="background_dark">#0F111A</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_dark">#1A1D2E</color>
+    
+    <!-- Refined Text Colors -->
+    <color name="text_primary">#1A1C1E</color>
+    <color name="text_secondary">#6C757D</color>
+    <color name="text_primary_dark">#F8F9FA</color>
+    <color name="text_secondary_dark">#ADB5BD</color>
+    
+    <!-- Card & Component Colors -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_background_dark">#24283B</color>
+    <color name="divider">#E9ECEF</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#00E676</color>
+    <color name="warning">#FFC400</color>
+    <color name="error">#FF5252</color>
+    <color name="info">#00B0FF</color>
+    
+    <!-- Common -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#212121</color>
+    <color name="transparent">#00000000</color>
+    
+    <!-- Modern Gradients (CSS style naming) -->
+    <color name="grad_purple_start">#8E2DE2</color>
+    <color name="grad_purple_end">#4A00E0</color>
+    
+    <color name="grad_blue_start">#00d2ff</color>
+    <color name="grad_blue_end">#3a7bd5</color>
+    
+    <color name="grad_green_start">#11998e</color>
+    <color name="grad_green_end">#38ef7d</color>
+</resources>

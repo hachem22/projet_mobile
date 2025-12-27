@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Override colors for Dark Mode to ensure consistency without changing every layout -->
+    <color name="background">@color/background_dark</color>
+    <color name="surface">@color/surface_dark</color>
+    <color name="card_background">@color/card_background_dark</color>
+    
+    <color name="text_primary">@color/text_primary_dark</color>
+    <color name="text_secondary">@color/text_secondary_dark</color>
+    
+    <color name="grad_purple_start">#7C4DFF</color>
+    <color name="grad_purple_end">#4527A0</color>
+</resources>
